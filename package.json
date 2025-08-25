@@ -1,0 +1,21 @@
+{
+  "name": "hello-from-toy-factory",
+  "version": "1.0.0",
+  "description": "A simple Node.js web app that greets visitors and logs their activity — built to demonstrate the full DevOps lifecycle from planning to improvement.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HEIN-KO-Profile/hello-from-toy-factory.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/HEIN-KO-Profile/hello-from-toy-factory/issues"
+  },
+  "homepage": "https://github.com/HEIN-KO-Profile/hello-from-toy-factory#readme"
+}

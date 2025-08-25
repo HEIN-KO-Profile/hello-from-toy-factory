@@ -1,0 +1,4 @@
+node_modules
+visits.log
+*.test.js
+.env
